@@ -1,0 +1,6 @@
+groq==1.7.0
+gTTS==2.5.4
+pillow==13.0.0
+pydantic==2.13.4
+scikit-learn==1.8.0
+streamlit==1.68.0
